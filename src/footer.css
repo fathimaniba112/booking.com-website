@@ -1,0 +1,34 @@
+.linksWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Both rows centered and responsive */
+.linksRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-width: 1200px;
+  font-size: 14px;
+  color: #003580;
+}
+
+.linkItem {
+  text-decoration: none;
+  color: #003580;
+  white-space: nowrap;
+}
+
+.linkItem:hover {
+  text-decoration: underline;
+}
+
+.separator {
+  color: #000;
+  margin: 0 2px;
+}
